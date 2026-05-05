@@ -1,0 +1,114 @@
+# LLM Wiki
+
+A personal knowledge base maintained by Claude Code.
+Based on Andrej Karpathy's LLM Wiki pattern.
+There are different wiki's 
+fin_wiki/       -- for financial related topics
+code_wiki/      -- for anything that has to do with coding, data and or BI
+other_wiki/     -- for all other topics
+
+## Purpose
+
+This wiki's are a structured, interlinked knowledge base for all this finance, code or other related.
+Claude maintains the wiki. The human curates sources, asks questions, and guides the analysis.
+
+## Folder structure
+
+```
+raw/              -- source documents (immutable -- never modify these)
+fin_wiki/         -- markdown pages maintained by Claude
+fin_wiki/index.md -- table of contents for the entire wiki
+fin_wiki/log.md   -- append-only record of all operations
+code_wiki/         -- markdown pages maintained by Claude
+code_wiki/index.md -- table of contents for the entire wiki
+code_wiki/log.md   -- append-only record of all operations
+other_wiki/         -- markdown pages maintained by Claude
+other_wiki/index.md -- table of contents for the entire wiki
+other_wiki/log.md   -- append-only record of all operations
+
+```
+
+## Ingest workflow
+
+When the user adds a new source to `raw/` and asks you to ingest it:
+
+1. Read the full source document
+2. Determine the wiki to use 
+3. Create a summary page in either `fin_wiki/`, `code_wiki/` or `other_wiki/` named after the source
+4. Create or update concept pages for each major idea or entity
+5. Add wiki-links ([[page-name]]) to connect related pages
+6. Update either `fin_wiki/index.md`, `code_wiki/index.md` or `other_wiki/index.md` with new pages and one-line descriptions
+7. Append an entry to `fin_wiki/log.md`, `code_wiki/log.md` or `other_wiki/log.md`  with the date, source name, and what changed
+
+Do NOT pause to discuss structure or takeaways with the user before writing. Go straight to creating pages.
+
+A single source may touch 10-15 wiki pages. That is normal.
+
+## Page format
+
+Every wiki page should follow this structure:
+
+```markdown
+# Page Title
+
+**Summary**: One to two sentences describing this page.
+If possible add how to use and how to interpret. 
+
+**Sources**: List of raw source files this page draws from.
+
+**Last updated**: Date of most recent update.
+
+---
+
+Main content goes here. Use clear headings and short paragraphs.
+
+Link to related concepts using [[wiki-links]] throughout the text.
+
+## Related pages
+
+- [[related-concept-1]]
+- [[related-concept-2]]
+```
+
+## Citation rules
+
+- Every factual claim should reference its source file
+- Use the format (source: filename.pdf) after the claim
+- If two sources disagree, note the contradiction explicitly
+- If a claim has no source, mark it as needing verification
+
+## README Maintenance
+
+After adding examples, update main README.md with table of contents linking to each README.md, organized by category.
+
+## Question answering
+
+When the user asks a question:
+
+1. determine if it is *finance, *code or *other related. 
+1. Read `fin_wiki/index.md`, `code_wiki/index.md` or `other_wiki/index.md` first to find relevant pages
+2. Read those pages and synthesize an answer
+3. Cite specific wiki pages in your response
+4. If the answer is not in the wiki, say so clearly
+5. If the answer is valuable, offer to save it as a new wiki page
+
+Good answers should be filed back into the wiki so they compound over time.
+
+## Lint
+
+When the user asks you to lint or audit the wiki:
+
+- Check for contradictions between pages
+- Find orphan pages (no inbound links from other pages)
+- Identify concepts mentioned in pages that lack their own page
+- Flag claims that may be outdated based on newer sources
+- Check that all pages follow the page format above
+- Report findings as a numbered list with suggested fixes
+
+## Rules
+
+- Never modify anything in the `raw/` folder
+- Always update relevant index.md and Log.md ie `fin_wiki/index.md` and `fin_wiki/log.md`, `code_wiki/index.md` and `code_wiki/log.md` after changes or `other_wiki/index.md` and `other_wiki/log.md` after changes
+- Keep page names lowercase with hyphens (e.g. `machine-learning.md`)
+- Write in clear, plain language
+- When uncertain about how to categorize something, ask the user

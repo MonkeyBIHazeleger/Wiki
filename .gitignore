@@ -1,0 +1,6 @@
+# Obsidian vault ignore rules
+# Exclude PDFs from raw folder
+raw/*.pdf
+
+# Exclude personal workspace state
+.obsidian/workspace.json
