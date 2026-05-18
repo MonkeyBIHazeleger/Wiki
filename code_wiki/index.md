@@ -8,3 +8,5 @@
 | [[game-dev-learning-path]] | Structured 7-phase learning path from zero to shipped game |
 | [[game-assets-and-tools]] | Free sprite/audio sources (Kenney, Freesound) and creation tools (Aseprite, Tiled) |
 | [[game-programming-patterns]] | Core patterns: Game Loop, State Machine, Observer, Component, Object Pool, Singleton |
+| [[ai-assisted-game-development]] | Building games with AI: case study of a Super Smash Bros. clone built in 6 hours with Claude, Gemini, and automated asset tools |
+| [[mcp-godot-claude-setup]] | Step-by-step MCP configuration guide for connecting Claude Code to GDAU game engine |
