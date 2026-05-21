@@ -245,16 +245,22 @@ See `tasks.md` for full details.
 
 | Category | Pages |
 |---|---|
+| Context engineering (overview & strategy) | 3 |
+| Context engineering (concepts) | 8 |
 | 2D game development (hub) | 1 |
 | Game engines | 1 |
 | Godot engine (deep dive) | 1 |
 | Learning path | 1 |
 | Assets and tools | 1 |
 | Programming patterns | 1 |
-| **Total** | **6** |
+| AI-assisted game development | 1 |
+| MCP & Godot integration | 1 |
+| **Total** | **19** |
 
-**Sources ingested**: awesome-learn-gamedev, GameDev-Resources, godot-make-pro-2d-games, 2D-Game-Development (GitHub repos, 2026-04-27)
+**Sources ingested**:
+- 2026-04-27: awesome-learn-gamedev, GameDev-Resources, godot-make-pro-2d-games, 2D-Game-Development (GitHub repos)
+- 2026-05-20: Kenny Liao "Make Claude Code 100x BETTER (Context Engineering)" (video transcript) — 11 new pages on context engineering, prompting, RAG, and attention mechanisms
 
 ---
 
-*Last updated: 2026-04-27 — added game-dev skill (7-phase workflow, 7 agents)*
+*Last updated: 2026-05-20 — context engineering pages ingested (context-engineering-overview, context-engineering-strategies, claude-code-context-mechanics, system-prompts-with-role-clarity, craft-framework, rag-and-context-engines, prompt-injection, adaptive-compression, flash-attention, few-shot-learning, tree-rag-architecture)*

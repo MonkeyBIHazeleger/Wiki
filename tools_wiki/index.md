@@ -79,4 +79,10 @@ Core concepts used in multi-agent systems.
 
 ## Recently Added (Ruflo - Multi-Agent AI Orchestration Platform)
 - [[ruflo-multi-agent-ai-orchestration-platform]] — 
+
+## Recently Added (LinkedIn banner prompt improvement for Interim Finance Professional at Finanxe)
+- [[linkedin-banner-prompt-improvement-for-interim-fin]] — 
+
+## Recently Added (LinkedIn banner prompt improvement for Interim Finance Professional at Finanxe (v2))
+- [[linkedin-banner-prompt-improvement-for-interim-fin]] — 
 See [[tools-wiki/log.md]] for a history of all additions and changes.

@@ -107,3 +107,15 @@ Append-only record of all additions and modifications to the tools wiki.
 **Source**: github
 **Topic**: Ruflo - Multi-Agent AI Orchestration Platform
 **Pages Created**: [[ruflo-multi-agent-ai-orchestration-platform]]
+
+## 2026-05-19
+
+**Source**: manual-research
+**Topic**: LinkedIn banner prompt improvement for Interim Finance Professional at Finanxe
+**Pages Created**: [[linkedin-banner-prompt-improvement-for-interim-fin]]
+
+## 2026-05-19
+
+**Source**: manual-research
+**Topic**: LinkedIn banner prompt improvement for Interim Finance Professional at Finanxe (v2)
+**Pages Created**: [[linkedin-banner-prompt-improvement-for-interim-fin]]
